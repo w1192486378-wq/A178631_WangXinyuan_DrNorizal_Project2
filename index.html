@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>A178631_WangXinyuan_DrNorizal_Project2</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f4f7f5;
+            color: #263c32;
+            line-height: 1.7;
+        }
+
+        header {
+            background: #174b38;
+            color: white;
+            text-align: center;
+            padding: 65px 20px;
+        }
+
+        header h1 {
+            font-size: 38px;
+            margin: 10px 0;
+        }
+
+        header p {
+            margin: 5px;
+        }
+
+        nav {
+            background: white;
+            padding: 18px;
+            text-align: center;
+            border-bottom: 1px solid #ddd;
+        }
+
+        nav a {
+            color: #174b38;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+            display: inline-block;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: auto;
+            padding: 25px;
+        }
+
+        section {
+            margin-bottom: 45px;
+        }
+
+        h2 {
+            color: #174b38;
+            border-bottom: 2px solid #b9d8c6;
+            padding-bottom: 10px;
+        }
+
+        h3 {
+            color: #216346;
+            margin-top: 0;
+        }
+
+        .card {
+            background: white;
+            border-radius: 15px;
+            padding: 25px;
+            margin-bottom: 22px;
+            box-shadow: 0 3px 12px #0000000a;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+            gap: 20px;
+        }
+
+        .grid .card {
+            margin-bottom: 0;
+        }
+
+        .button {
+            display: inline-block;
+            background: #216346;
+            color: white;
+            text-decoration: none;
+            padding: 10px 20px;
+            border-radius: 8px;
+            margin: 8px 5px 8px 0;
+        }
+
+        .button:hover {
+            background: #123d2b;
+        }
+
+        .reflection {
+            background: #edf6f0;
+            padding: 15px;
+            border-left: 4px solid #34865e;
+            border-radius: 5px;
+        }
+
+        .sdg {
+            background: #e4f1e8;
+            border-radius: 12px;
+            padding: 20px;
+        }
+
+        .screenshot {
+            width: 100%;
+            max-height: 450px;
+            object-fit: contain;
+            border-radius: 10px;
+        }
+
+        footer {
+            background: #174b38;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 28px;
+            }
+
+            nav a {
+                margin: 5px 8px;
+            }
+
+            main {
+                padding: 15px;
+            }
+
+            .grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <p>UNIVERSITI KEBANGSAAN MALAYSIA</p>
+    <h1>Mobile Programming E-Portfolio</h1>
+    <p>TM2213 Mobile Programming</p>
+    <p>Wang Xinyuan | A178631</p>
+    <p>Lecturer: Dr Norizal</p>
+</header>
+
+<nav>
+    <a href="#about">About Me</a>
+    <a href="#labs">Lab Exercises</a>
+    <a href="#projects">Projects</a>
+    <a href="#reflection">Reflection</a>
+</nav>
+
+<main>
+
+<section id="about">
+
+    <h2>About Me</h2>
+
+    <div class="card">
+        <h3>Wang Xinyuan</h3>
+
+        <p><strong>Matric Number:</strong> A178631</p>
+        <p><strong>Course:</strong> TM2213 Mobile Programming</p>
+        <p><strong>Lecturer:</strong> Dr Norizal</p>
+
+        <p>
+            I am a student at Universiti Kebangsaan Malaysia.
+            This portfolio presents my learning journey in mobile
+            application development using Kotlin and Jetpack Compose.
+        </p>
+
+        <h3>Learning Goals</h3>
+
+        <ul>
+            <li>Develop Android applications using Kotlin.</li>
+            <li>Create interactive user interfaces.</li>
+            <li>Understand navigation and state management.</li>
+            <li>Learn how to store and retrieve data.</li>
+            <li>Integrate cloud services, REST APIs and sensors.</li>
+        </ul>
+
+        <div class="sdg">
+            <strong>
+                SDG 12 – Responsible Consumption and Production
+            </strong>
+
+            <p>
+                My project aims to reduce food waste by helping
+                users manage, share and make better use of
+                available food.
+            </p>
+        </div>
+    </div>
+
+</section>
+
+<section id="labs">
+
+    <h2>Lab Exercises</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>Lab 1 – User Interface</h3>
+
+            <p>
+                I created a birthday greeting card using
+                Jetpack Compose, Text, Image and layout components.
+            </p>
+
+            <a class="button"
+               href="https://youtu.be/88u1q3XFYNA"
+               target="_blank">
+                Watch Lab 1
+            </a>
+
+            <div class="reflection">
+                <strong>Reflection</strong>
+                <p>
+                    I learned how to create a basic Android
+                    interface and arrange text and images
+                    using different layout components.
+                </p>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>Lab 2 – User Interaction</h3>
+
+            <p>
+                I added a text input field and a button
+                to generate a personalised birthday greeting.
+            </p>
+
+            <a class="button"
+               href="https://youtu.be/W_BmNnPizCo"
+               target="_blank">
+                Watch Lab 2
+            </a>
+
+            <div class="reflection">
+                <strong>Reflection</strong>
+                <p>
+                    I learned how to use remember and
+                    mutableStateOf to store user input and
+                    update the interface when the data changes.
+                </p>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>Lab 3 – Material Design</h3>
+
+            <p>
+                I improved the greeting application using
+                Material Design components, cards, icons
+                and expandable content.
+            </p>
+
+            <a class="button"
+               href="https://youtu.be/3WciWqSy9j8"
+               target="_blank">
+                Watch Lab 3
+            </a>
+
+            <div class="reflection">
+                <strong>Reflection</strong>
+                <p>
+                    I learned how to organise information
+                    using cards and make the interface more
+                    interactive with icons and animations.
+                </p>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>Lab 4 – Navigation</h3>
+
+            <p>
+                I created multiple screens and connected them
+                using Navigation Compose and ViewModel.
+            </p>
+
+            <a class="button"
+               href="https://youtu.be/TgUvslvzGTY"
+               target="_blank">
+                Watch Lab 4
+            </a>
+
+            <div class="reflection">
+                <strong>Reflection</strong>
+                <p>
+                    I learned how to navigate between screens
+                    and share data using ViewModel.
+                    I also learned how to return to the previous
+                    screen using popBackStack.
+                </p>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>Lab 5 – Room Database</h3>
+
+            <p>
+                I implemented a Room database to save
+                guest names and birthday messages locally.
+            </p>
+
+            <a class="button"
+               href="https://youtu.be/T7quqUAvqNc"
+               target="_blank">
+                Watch Lab 5
+            </a>
+
+            <div class="reflection">
+                <strong>Reflection</strong>
+                <p>
+                    Connecting the database to the interface
+                    was challenging. I learned how Entity,
+                    DAO, Repository and ViewModel work together
+                    to save and retrieve data.
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="projects">
+
+    <h2>Project Submissions</h2>
+
+    <div class="card">
+
+        <h3>Project 1 – Food Waste Tracker</h3>
+
+        <h4>Problem Statement</h4>
+
+        <p>
+            People sometimes forget what food they have
+            at home and purchase more than they need.
+            This can lead to unnecessary food waste.
+        </p>
+
+        <h4>Project Description</h4>
+
+        <p>
+            Food Waste Tracker helps users record food names
+            and quantities, view food details and check
+            their food summary.
+        </p>
+
+        <h4>Main Features</h4>
+
+        <ul>
+            <li>Welcome Screen</li>
+            <li>Add Food</li>
+            <li>Food List</li>
+            <li>Food Details</li>
+            <li>Food Summary</li>
+        </ul>
+
+        <a class="button"
+           href="https://youtu.be/ln4YyrUDrAw"
+           target="_blank">
+            Watch Project 1
+        </a>
+
+        <div class="reflection">
+            <strong>Lessons Learned</strong>
+
+            <p>
+                I learned how to combine different screens
+                into one application. I also learned how
+                to manage food records using ViewModel
+                and validate user input.
+            </p>
+        </div>
+
+    </div>
+
+    <div class="card">
+
+        <h3>Project 2 – Food Waste Tracker</h3>
+
+        <h4>Problem Statement</h4>
+
+        <p>
+            Users need a convenient way to keep food records,
+            share extra food and find recipes using ingredients
+            they already have.
+        </p>
+
+        <h4>Project Description</h4>
+
+        <p>
+            Project 2 extends Food Waste Tracker by adding
+            local storage, cloud storage, authentication,
+            online recipe search and a hardware sensor.
+        </p>
+
+        <h4>Main Features</h4>
+
+        <ul>
+            <li>Firebase email and password authentication</li>
+            <li>Room local database</li>
+            <li>Firebase Firestore cloud storage</li>
+            <li>Food search and sharing</li>
+            <li>Food summary and sharing statistics</li>
+            <li>Recipe search using TheMealDB REST API</li>
+            <li>Accelerometer to clear the search input</li>
+        </ul>
+
+        <h4>Technologies Used</h4>
+
+        <p>
+            Kotlin, Jetpack Compose, ViewModel,
+            Navigation Compose, Room Database,
+            Firebase Authentication, Cloud Firestore,
+            Retrofit and Accelerometer.
+        </p>
+
+        <a class="button"
+           href="https://youtu.be/6P7Xhc34hEA"
+           target="_blank">
+            Watch Project 2
+        </a>
+
+        <a class="button"
+           href="https://github.com/w1192486378-wq/A178631_WangXinyuan_DrNorizal_Project2"
+           target="_blank">
+            GitHub Repository
+        </a>
+
+        <div class="reflection">
+            <strong>Lessons Learned</strong>
+
+            <p>
+                I learned the difference between local and
+                cloud storage. I also learned how to retrieve
+                online data using Retrofit and detect device
+                movement using an accelerometer.
+            </p>
+
+            <p>
+                One challenge was accessing Firestore before
+                the user logged in. I solved this by loading
+                cloud data after successful authentication.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="reflection">
+
+    <h2>Reflection and Learning Journey</h2>
+
+    <div class="card">
+
+        <h3>My Learning Experience</h3>
+
+        <p>
+            At the beginning of this course, I learned how
+            to create simple user interfaces using Kotlin
+            and Jetpack Compose. As the course progressed,
+            I learned how to handle user input, navigate
+            between screens and manage application data.
+        </p>
+
+        <p>
+            The most challenging part was connecting the
+            application to databases and online services.
+            Through testing and debugging, I gained a better
+            understanding of how different components
+            communicate with each other.
+        </p>
+
+        <h3>SDG Impact</h3>
+
+        <p>
+            My Food Waste Tracker supports SDG 12 by encouraging
+            users to keep track of their food, share extra
+            ingredients and discover recipes using available
+            food. These features can help users develop more
+            responsible consumption habits.
+        </p>
+
+        <h3>Future Improvements</h3>
+
+        <p>
+            In the future, I would like to add expiry date
+            reminders, food categories and more accurate
+            food waste statistics.
+        </p>
+
+    </div>
+
+</section>
+
+</main>
+
+<footer>
+    <p>Wang Xinyuan | A178631</p>
+    <p>TM2213 Mobile Programming</p>
+    <p>Universiti Kebangsaan Malaysia</p>
+</footer>
+
+</body>
+</html>
